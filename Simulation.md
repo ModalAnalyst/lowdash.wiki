@@ -1,4 +1,4 @@
-LTI systems 
+The response of LTI system can be calculated using the high-level `o_sim` parser or the low-level `f_` functions corresponding to each method.
 
 # Simulation of LTI systems
 
