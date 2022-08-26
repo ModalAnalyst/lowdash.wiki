@@ -14,3 +14,4 @@ The name "lowdash" comes from the naming scheme of the repository:
 * `m_` data management tools: search functions, dataset merging
 * `o_` high-level parsers: outputs are data container or plots
 * `p_` plots: low-level code for plotting
+* `x_` examples: function and scripts
